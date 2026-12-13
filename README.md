@@ -1,12 +1,12 @@
 # app-dev
 My first repository
 
-# My Favorite Series
+# My Favorite Movie
 
-My favorite series is Stranger Things.
+My favorite movie is Avengers: Endgame.
 
 ## Why I Like It
 
-- Interesting story
-- Good characters
-- Exciting episodes
+- Action-packed
+- Great story
+- Favorite characters

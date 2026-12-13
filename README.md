@@ -10,3 +10,5 @@ My favorite movie is Avengers: Endgame.
 - Action-packed
 - Great story
 - Favorite characters
+
+My favorite character is Eleven.
